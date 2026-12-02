@@ -42,9 +42,9 @@ behavior.
 Pairing refreshes wait until combat ends and then use current display state.
 Danders' native secure roster and child-visibility updates continue during combat.
 
-Version `12.1.5-2` targets Retail 12.1.5 and Danders Frames v5.3.3. The integration
-uses Danders' internal group-order and displayed-count interfaces, so a future
-Danders update may require changes. It passes a Lua 5.1 syntax check; live and
+Version `12.1.7-3` targets Retail 12.1.7 and requires Danders Frames. The companion
+uses internal group-order and displayed-count interfaces from Danders Frames v5.3.3,
+so a Danders update may require changes. It passes a Lua 5.1 syntax check. Live and
 preview layouts, hidden/empty group changes, growth directions and wrapping,
 click casting, and combat transitions (including combat reloads) still need
 in-game verification.
